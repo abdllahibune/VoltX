@@ -1,0 +1,6 @@
+{
+  "name": "VoltX / فولتكس",
+  "description": "Premium electronics store for Mauritania with MRU/MRO dual currency and RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["E-commerce", "Multi-currency", "Digital Payments"]
+}
